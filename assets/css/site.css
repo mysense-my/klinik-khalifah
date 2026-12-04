@@ -7,7 +7,9 @@
 :root {
   --c-heading: #18205E;     
   --c-dark: #2E3192;        
-  --c-btn: #2B3990;         
+  --c-indigo: #2B3990;      
+  --c-btn: #00873E;         
+  --c-green-fill: #00873E;  
   --c-sky: #8EC5E3;         
   --c-sky-strong: #79B8E0;  
   --c-sky-deep: #3F86BF;    
@@ -95,7 +97,7 @@ ul { list-style: none; }
 .btn { position: relative; display: inline-flex; align-items: center; justify-content: center; padding: 16px 20px;
   border-radius: 32px; overflow: hidden; background: var(--c-btn); color: #fff; white-space: nowrap; cursor: pointer; }
 .btn--white { background: #fff; color: var(--c-dark); }
-.btn--sky { background: var(--c-sky); color: var(--c-heading); }   
+.btn--sky { background: var(--c-btn); color: #fff; }   
 .btn__in { position: relative; display: flex; align-items: center; gap: 10px;
   transition: transform var(--sp-btn-d) var(--sp-btn); }
 .btn__label { font-family: var(--ff-body); font-weight: 500; font-size: 16px; line-height: 1.5; letter-spacing: .16px; color: currentColor; white-space: pre; }
@@ -194,7 +196,7 @@ ul { list-style: none; }
   animation: fab-in .5s var(--e-reveal) .8s backwards;
   transition: transform var(--sp-soft-04-d) var(--sp-soft-04); }
 .fab--wa { background: #25D366; }
-.fab--call { background: var(--c-btn); animation-delay: .95s; }
+.fab--call { background: var(--c-indigo); animation-delay: .95s; }
 .fab--wa .ic { width: 32px; height: 32px; }
 .fab--call .ic { width: 28px; height: 28px; }
 @media (hover: hover) { .fab:hover { transform: scale(1.06); } }
@@ -478,20 +480,20 @@ ul { list-style: none; }
 }
 .badge__dot, .dot { background: var(--c-green); }
 .stat__num { color: var(--c-green); }                       
-.srow__tag { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 100px; background: var(--c-sky);
-  color: var(--c-heading); font-family: var(--ff-body); font-weight: 500; font-size: 14px; line-height: 1.4; white-space: nowrap; }
-.srow__tagdot { width: 8px; height: 8px; border-radius: 2px; background: var(--c-green); flex: none; }
+.srow__tag { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 100px; background: var(--c-green-fill);
+  color: #fff; font-family: var(--ff-body); font-weight: 500; font-size: 14px; line-height: 1.4; white-space: nowrap; }
+.srow__tagdot { width: 8px; height: 8px; border-radius: 2px; background: #fff; flex: none; }
 @media (hover: hover) { .srow:hover .srow__arrow { background: var(--c-green); color: #fff; } }
 .faq__item.is-open .faq__ic { background: var(--c-green); color: #fff; }
-.why--band { background: var(--c-dark); }
+.why--band { background: var(--c-green-fill); }
 .why--band .shead__title, .why--band .shead__para, .why--band .badge__text { color: #fff; }
-.why--band .badge__dot { background: var(--c-sky); }
+.why--band .badge__dot { background: #fff; }
 .why--band .why__card { background: #fff; }
 .team--band { background: var(--c-sky); }
 .team__tick.is-static { justify-content: center; }
 .team__tick.is-static .tick__track { width: 100%; justify-content: center; }
 .team__tick.is-static .team__slot { width: min(306px, calc((100vw - 2 * var(--pad-x) - 48px) / 3)); }
-.cta__card--green { background: var(--c-green); }
+.cta__card--green { background: var(--c-green-fill); }
 .cta__card--green .shead__title { color: #fff; }
 .cta__card--green .shead__para, .cta__card--green .badge__text { color: #fff; font-weight: 700; font-size: 20px; }
 .cta__card--green .badge__dot { background: #fff; }
@@ -501,6 +503,10 @@ ul { list-style: none; }
   .srow--home .srow__arrow { background: var(--c-green); color: #fff; }
 }
 .appt__list { max-width: 620px; margin-inline: auto; }   
+.tband, .hcard__strip { background: var(--c-green-fill); }
+.tband .tick__sep { color: #fff; }
+.cta__card--green .btn { background: #fff; color: var(--c-green-fill); }   
+.hcard__lab { color: #fff; }   
 .bookd { position: fixed; inset: 0; margin: auto; width: min(760px, calc(100% - 32px)); max-height: calc(100% - 32px); padding: 0; border: 0;
   border-radius: 16px; background: transparent; color: inherit; overflow: visible; }
 .bookd::backdrop { background: rgba(25, 25, 25, .55); }
