@@ -293,7 +293,7 @@ ul { list-style: none; }
   .srow--home .srow__bg, .srow--home .srow__num, .srow--home .srow__dot { display: none; }
   .srow--home .srow__img { grid-column: 1; grid-row: 1 / -1; width: 112px; height: 75px; max-width: none; flex: none;
     align-self: center; border-radius: 10px; }
-  .srow--home .srow__img img { object-position: 50% var(--pyt, 50%); }
+  .srow--home .srow__img img { object-position: var(--px, 50%) var(--pyt, 50%); }
   .srow--home .srow__left { grid-column: 2; grid-row: 2; gap: 0; padding: 0; }
   .srow--home .srow__title { font-size: 18px; line-height: 1.3; }
   .srow--home .srow__right { display: contents; }
