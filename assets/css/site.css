@@ -476,6 +476,31 @@ ul { list-style: none; }
   .foot__bottom-in { flex-direction: column; align-items: flex-start; gap: 12px; }
   .foot__ticker .tick__track { --gap: 32px !important; }
 }
+.badge__dot, .dot { background: var(--c-green); }
+.stat__num { color: var(--c-green); }                       
+.srow__tag { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 100px; background: var(--c-sky);
+  color: var(--c-heading); font-family: var(--ff-body); font-weight: 500; font-size: 14px; line-height: 1.4; white-space: nowrap; }
+.srow__tagdot { width: 8px; height: 8px; border-radius: 2px; background: var(--c-green); flex: none; }
+@media (hover: hover) { .srow:hover .srow__arrow { background: var(--c-green); color: #fff; } }
+.faq__item.is-open .faq__ic { background: var(--c-green); color: #fff; }
+.why--band { background: var(--c-dark); }
+.why--band .shead__title, .why--band .shead__para, .why--band .badge__text { color: #fff; }
+.why--band .badge__dot { background: var(--c-sky); }
+.why--band .why__card { background: #fff; }
+.team--band { background: var(--c-sky); }
+.team__tick.is-static { justify-content: center; }
+.team__tick.is-static .tick__track { width: 100%; justify-content: center; }
+.team__tick.is-static .team__slot { width: min(306px, calc((100vw - 2 * var(--pad-x) - 48px) / 3)); }
+.cta__card--green { background: var(--c-green); }
+.cta__card--green .shead__title { color: #fff; }
+.cta__card--green .shead__para, .cta__card--green .badge__text { color: #fff; font-weight: 700; font-size: 20px; }
+.cta__card--green .badge__dot { background: #fff; }
+@media (max-width: 1199.98px) {
+  .srow--home .srow__tag { margin-top: 6px; padding: 3px 10px; gap: 6px; font-size: 12px; }
+  .srow--home .srow__tagdot { width: 6px; height: 6px; }
+  .srow--home .srow__arrow { background: var(--c-green); color: #fff; }
+}
+.appt__list { max-width: 620px; margin-inline: auto; }   
 .bookd { position: fixed; inset: 0; margin: auto; width: min(760px, calc(100% - 32px)); max-height: calc(100% - 32px); padding: 0; border: 0;
   border-radius: 16px; background: transparent; color: inherit; overflow: visible; }
 .bookd::backdrop { background: rgba(25, 25, 25, .55); }

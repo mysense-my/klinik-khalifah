@@ -116,8 +116,13 @@
     const speed = parseFloat(root.dataset.speed || 50);
     const originals = Array.from(track.children);
     let setW = 0, x = 0, last = 0, visible = true;
+    const still = root.dataset.staticFrom ? matchMedia(`(min-width: ${root.dataset.staticFrom}px)`) : null;
     function fill() {
       $$('[data-clone]', track).forEach(n => n.remove());
+      if (still) {
+        root.classList.toggle('is-static', still.matches);
+        if (still.matches) { setW = 0; x = 0; track.style.transform = ''; return; }
+      }
       const gap = parseFloat(getComputedStyle(track).columnGap) || 0;
       setW = originals.reduce((s, n) => s + n.getBoundingClientRect().width, 0) + gap * originals.length;
       if (!setW) return;
