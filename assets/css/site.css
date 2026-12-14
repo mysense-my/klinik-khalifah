@@ -411,8 +411,9 @@ ul { list-style: none; }
 .bcard__title { color: var(--c-heading); }
 .bcard__bottom { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; }
 .bcard__phone { white-space: nowrap; transition: color .3s var(--e-hover); }
-.bcard__more { display: flex; align-items: center; gap: 8px; transition: color .3s var(--e-hover); }
-.bcard__more .ic { width: 16px; height: 16px; padding: 4px; color: var(--c-body); }
+.bcard__more { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 999px; background: var(--c-btn); color: #fff; font-size: 14px; font-weight: 600; line-height: 1.2; white-space: nowrap; box-shadow: 0 3px 10px rgba(0,135,62,.2); transition: background .3s var(--e-hover), transform .3s var(--e-hover); }
+.bcard__more .ic { width: 14px; height: 14px; padding: 3px; color: #fff; }
+.bcard__more:hover { background: var(--c-heading); color: #fff; transform: translateY(-2px); }
 @media (max-width: 1199.98px) {
   .blogh__wrap { gap: 32px; }
   .blogh__rows { display: grid; grid-template-columns: repeat(2, minmax(50px, 1fr)); gap: 24px; } .blogh__grid { display: contents; }
